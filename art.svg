@@ -1,0 +1,40 @@
+<svg class="picture" viewBox="0 0 440 242" aria-hidden="true" fill="none" stroke="#15233e" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+  <pattern id="dots" width="13" height="13" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".9" fill="#b6bdc8" stroke="none"/></pattern>
+  <pattern id="hatch" patternUnits="userSpaceOnUse" width="4" height="5" patternTransform="rotate(25)"><path d="M1 0v5" stroke="#192136" stroke-width="1.3"/></pattern>
+  <g id="coin" stroke-width="1.8">
+    <path d="M-51 0v12a51 19 0 0 0 102 0V0Z" fill="#ff8a3c"/>
+    <path d="M-49 1v12a49 17 0 0 0 98 0V1Z" fill="url(#hatch)" stroke="none"/>
+    <ellipse rx="51" ry="19" fill="#ffab5f"/>
+    <ellipse rx="41" ry="14" fill="#ffd393" stroke-width="1.3"/>
+    <path d="M-41 -1a41 14 0 0 1 82 0" stroke-width="2.5"/>
+  </g>
+  <path id="spark" stroke-width="1.7" d="M0 -14 Q1 -1 12 0 Q1 1 0 14 Q-1 1 -12 0 Q-1 -1 0 -14Z"/>
+</defs>
+<path fill="url(#dots)" stroke="none" d="M20 35h387v175H20z"/>
+<g stroke-width="1.35" stroke="#657084"><path d="M14 66h11m-5-6v11m385 85h10m-5-5v10M261 18h11m-5-5v10M193 206h10m-5-5v10"/></g>
+<path d="M99 117C83 33 178 20 218 63S190 148 166 118s44-55 100-49" stroke-dasharray="5 6" stroke-width="2.3" stroke="#294ae4"/>
+<path d="M258 61l11 8-11 7" stroke="#294ae4" stroke-width="2.5"/>
+<ellipse fill="#18233c" cx="101" cy="195" rx="66" ry="15" stroke="none" opacity=".12"/>
+<ellipse fill="#18233c" cx="101" cy="191" rx="53" ry="17"/>
+<g transform="translate(96 0)">
+  <use href="#coin" y="174"/><use href="#coin" x="2" y="162"/><use href="#coin" x="-1" y="150"/><use href="#coin" x="-2" y="138"/><use href="#coin" y="126"/><use href="#coin" x="3" y="114"/>
+  <path d="M-18 115l10-5 12 2 8-5 13 7-9 6-13-3-8 4z" stroke="none" fill="#1c2845"/>
+</g>
+<g transform="translate(278 56) rotate(-10)" stroke-width="2.3">
+  <path fill="#18233c" transform="translate(5 7)" d="M24 0h73q25 0 25 24v33q0 24-25 24H64l-26 23V81H24Q0 81 0 57V24Q0 0 24 0Z"/>
+  <path fill="#3454ed" d="M24 0h73q25 0 25 24v33q0 24-25 24H64l-26 23V81H24Q0 81 0 57V24Q0 0 24 0Z"/>
+  <g fill="#fffdf6" stroke-width="1.6"><circle cx="34" cy="40" r="7.5"/><circle cx="61" cy="40" r="7.5"/><circle cx="88" cy="40" r="7.5"/></g>
+  <path d="M7 24q0-17 17-17h13" stroke="#9db9ff" stroke-width="2"/>
+</g>
+<g transform="translate(213 150) rotate(12)" stroke-width="1.8">
+  <rect x="4" y="5" width="75" height="49" rx="6" fill="#142442"/>
+  <rect width="75" height="49" rx="6" fill="#fffdf8"/>
+  <path d="M3 46 31 22m41 24L44 22"/><path d="M2 4 34 29q4 3 8 0L73 4" fill="#edeffa"/>
+  <path d="M25 58H5M19 65H9" stroke="#294ae4" stroke-width="2.4"/>
+</g>
+<use href="#spark" x="50" y="84" fill="#fffdf6"/>
+<use href="#spark" x="355" y="188" fill="#ff8a3c"/>
+<use href="#spark" transform="translate(377 176) scale(.56)" fill="#fffdf6"/>
+<g stroke-width="2.5"><path d="m263 36-10-7m20 1-4-12M406 33l8-12m0 21 12-4"/></g>
+</svg>
